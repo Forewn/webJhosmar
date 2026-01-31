@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Jhosmar Suarez - Systems Engineer & Backend Builder. Portfolio V3.">
+    <title>Jhosmar Suarez | Backend Engineer</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav container">
+            <a href="#" class="nav__logo">Jhosmar<span>.dev</span></a>
+
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="#home" class="nav__link active-link">_home</a></li>
+                    <li class="nav__item"><a href="#stack" class="nav__link">_stack</a></li>
+                    <li class="nav__item"><a href="#experience" class="nav__link">_experience</a></li>
+                    <li class="nav__item"><a href="#projects" class="nav__link">_projects</a></li>
+                    <li class="nav__item"><a href="#contact" class="nav__link">_contact</a></li>
+                </ul>
+                <div class="nav__close" id="nav-close"><i class="fa-solid fa-xmark"></i></div>
+            </div>
+            <div class="nav__toggle" id="nav-toggle"><i class="fa-solid fa-bars"></i></div>
+        </nav>
+    </header>
+
+    <main class="main">
+        <!-- Hero Section -->
+        <section class="home section" id="home">
+            <div class="container home__content grid">
+                <div class="home__data">
+                    <span class="home__subtitle">&lt;Systems Engineer /&gt;</span>
+                    <h1 class="home__title">Building the Future of <br> Automation & AI</h1>
+                    <p class="home__description">
+                        I design robust, scalable backend architectures and deploy intelligent multi-agent systems.
+                        Turning complex requirements into efficient, modular code.
+                    </p>
+
+                    <div class="home__buttons">
+                        <a href="#contact" class="button button--primary">
+                            Schedule Call <i class="fa-solid fa-calendar-check button__icon"></i>
+                        </a>
+                        <a href="https://github.com/Forewn" target="_blank" class="button button--ghost">
+                            View GitHub <i class="fa-brands fa-github button__icon"></i>
+                        </a>
+                    </div>
+
+                    <!-- Tech Badges -->
+                    <div class="tech-stack">
+                        <div class="tech-badge"><i class="fa-brands fa-node-js"></i> Node.js</div>
+                        <div class="tech-badge"><i class="fa-brands fa-react"></i> React</div>
+                        <div class="tech-badge"><i class="fa-solid fa-database"></i> SQL</div>
+                        <div class="tech-badge"><i class="fa-solid fa-bolt"></i> n8n</div>
+                        <div class="tech-badge"><i class="fa-brands fa-docker"></i> Docker</div>
+                        <div class="tech-badge"><i class="fa-solid fa-robot"></i> OpenAI Agents</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section (Corporate + LLC) -->
+        <section class="experience section" id="experience">
+            <h2 class="section__title">Experience</h2>
+            <span class="section__subtitle">./career_path.sh</span>
+
+            <div class="container grid">
+
+                <!-- Role 1 -->
+                <div class="experience__card">
+                    <div class="experience__header">
+                        <div>
+                            <h3 class="experience__role">Backend Developer</h3>
+                            <span class="experience__company">@ SEO Contenidos / Entrepreneurship</span>
+                        </div>
+                        <span class="experience__date">Feb 2025 - Present</span>
+                    </div>
+                    <p class="project__desc">
+                        Designing multi-agent system architectures using n8n and MCP protocol.
+                        Building secure web interfaces for voter intention data collection with real-time analytics.
+                    </p>
+                    <div class="project__tags">
+                        <span class="project__tag">n8n</span>
+                        <span class="project__tag">AI Agents</span>
+                        <span class="project__tag">Security</span>
+                    </div>
+                </div>
+
+                <!-- Role 2 -->
+                <div class="experience__card">
+                    <div class="experience__header">
+                        <div>
+                            <h3 class="experience__role">IT Specialist / Instructor</h3>
+                            <span class="experience__company">@ Fundacite Táchira</span>
+                        </div>
+                        <span class="experience__date">May 2024 - Feb 2025</span>
+                    </div>
+                    <p class="project__desc">
+                        Delivered Python and backend workshops. Designed auditing frameworks for biometric security and
+                        infrastructure.
+                        Automated administrative workflows with Google Apps Script.
+                    </p>
+                    <div class="project__tags">
+                        <span class="project__tag">Python</span>
+                        <span class="project__tag">Auditing</span>
+                        <span class="project__tag">Mentorship</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="projects section" id="projects">
+            <h2 class="section__title">Selected Work</h2>
+            <span class="section__subtitle">git log --oneline</span>
+
+            <div class="projects__container container grid">
+                <!-- Project 1 -->
+                <a href="https://github.com/Forewn/ClosedBox" target="_blank" class="project__card">
+                    <i class="fa-solid fa-comment-slash project__icon"></i>
+                    <h3 class="project__title">ClosedBox</h3>
+                    <p class="project__desc">Secure messaging platform featuring end-to-end encryption and encrypted
+                        user sessions to prevent data leaks.</p>
+                    <div class="project__tags">
+                        <span class="project__tag">Encryption</span>
+                        <span class="project__tag">Security</span>
+                    </div>
+                </a>
+
+                <!-- Project 2 -->
+                <a href="https://github.com/Forewn/ccpomarrosos" target="_blank" class="project__card">
+                    <i class="fa-solid fa-city project__icon"></i>
+                    <h3 class="project__title">Community Mgmt</h3>
+                    <p class="project__desc">Scalable platform managing 2,500+ members. Implements UUIDs, SQL views, and
+                        audit triggers for data integrity.</p>
+                    <div class="project__tags">
+                        <span class="project__tag">SQL</span>
+                        <span class="project__tag">Optimization</span>
+                    </div>
+                </a>
+
+                <!-- Project 3 -->
+                <a href="https://github.com/Forewn/esp32miau" target="_blank" class="project__card">
+                    <i class="fa-solid fa-camera project__icon"></i>
+                    <h3 class="project__title">ESP32-CAM Security</h3>
+                    <p class="project__desc">IoT surveillance system with real-time streaming via Wi-Fi/Bluetooth.
+                        Low-cost implementation for high-impact security.</p>
+                    <div class="project__tags">
+                        <span class="project__tag">IoT</span>
+                        <span class="project__tag">C++</span>
+                    </div>
+                </a>
+
+                <!-- Project 4 -->
+                <a href="https://github.com/Forewn/actas-elecciones-2024" target="_blank" class="project__card">
+                    <i class="fa-solid fa-square-poll-vertical project__icon"></i>
+                    <h3 class="project__title">Election Analytics</h3>
+                    <p class="project__desc">High-traffic system for collecting and visualizing public opinion metrics
+                        during 2024 elections.</p>
+                    <div class="project__tags">
+                        <span class="project__tag">Data Analysis</span>
+                        <span class="project__tag">Scale</span>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <!-- Contact Section (Terminal) -->
+        <section class="contact section" id="contact">
+            <div class="container">
+                <div class="terminal">
+                    <div class="terminal__header">
+                        <div class="terminal__dot"></div>
+                        <div class="terminal__dot"></div>
+                        <div class="terminal__dot"></div>
+                    </div>
+
+                    <div class="terminal__body">
+                        <div class="terminal__line">
+                            <span class="terminal__prompt">User@Jhosmar:~$</span>
+                            <span class="terminal__cmd">contact --email</span>
+                        </div>
+                        <a href="mailto:jhosmar.work@gmail.com" class="terminal__output terminal__link">
+                            "jhosmar.work@gmail.com"
+                        </a>
+
+                        <div class="terminal__line">
+                            <span class="terminal__prompt">User@Jhosmar:~$</span>
+                            <span class="terminal__cmd">contact --whatsapp</span>
+                        </div>
+                        <a href="https://wa.me/584247420767" target="_blank" class="terminal__output terminal__link">
+                            "+58 424 742 0767 (Connect)"
+                        </a>
+
+                        <div class="terminal__line">
+                            <span class="terminal__prompt">User@Jhosmar:~$</span>
+                            <span class="terminal__cmd">status</span>
+                        </div>
+                        <span class="terminal__output text-green">
+                            "Available for new challenges. Ready to build."
+                        </span>
+
+                        <div class="terminal__line">
+                            <span class="terminal__prompt">User@Jhosmar:~$</span>
+                            <span class="terminal__cmd"><span class="cursor">_</span></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer container">
+        <span class="footer__copy">
+            &copy; 2026 Jhosmar Suarez. Built with <i class="fa-solid fa-code"></i> & Intelligence.
+        </span>
+    </footer>
+
+    <!-- JS -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>
